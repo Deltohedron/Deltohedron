@@ -4,12 +4,10 @@
 
 🤯 Studying  |  😍 Playing  |  😎 Running  |  🤣 Chatting
 
-[//]: # [![Matsukiri's GitHub stats](https://github-readme-stats.vercel.app/api?username=matsukiri)](https://github.com/anuraghazra/github-readme-stats)
-
 - 🔭 I’m currently working on nothing
 - 🌱 I’m currently learning nothing
 - 😄 I’m looking to collaborate on playing Arknights
-- 🤔 I’m looking for help with nothing
+- 🤔 I’m looking for you
 - 💬 Ask me about nothing
 - ⚡ Fun fact: Arknights
 
