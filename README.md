@@ -4,7 +4,7 @@
 
 🤯 Studying  |  😍 Playing  |  😎 Running  |  🤣 Chatting
 
-[![Matsukiri's GitHub stats](https://github-readme-stats.vercel.app/api?username=matsukiri)](https://github.com/anuraghazra/github-readme-stats)
+[//]:# [![Matsukiri's GitHub stats](https://github-readme-stats.vercel.app/api?username=matsukiri)](https://github.com/anuraghazra/github-readme-stats)
 
 - 🔭 I’m currently working on nothing
 - 🌱 I’m currently learning nothing
